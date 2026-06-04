@@ -33,7 +33,7 @@
 
 ## Part of the Evolution Foundation ecosystem
 
-Evolution Go is one of the messaging engines maintained by Evolution Foundation. It is used as a WhatsApp provider by the [Evo CRM Community](https://github.com/evolution-foundation/evo-crm-community) and other projects in the ecosystem.
+Evolution Go is one of the messaging engines maintained by Evolution Foundation. It is used as a WhatsApp provider by the [InovChat Community](https://github.com/evolution-foundation/evo-crm-community) and other projects in the ecosystem.
 
 ---
 
